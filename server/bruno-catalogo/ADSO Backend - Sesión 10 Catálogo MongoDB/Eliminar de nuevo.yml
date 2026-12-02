@@ -1,0 +1,21 @@
+info:
+  name: Eliminar de nuevo
+  type: http
+  seq: 1
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/api/dev/content/{{contentId}}"
+  auth: inherit
+
+runtime:
+  variables:
+    - name: contentId
+      value: 6b0a1d0f82c2707e26eb5ede
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

@@ -1,0 +1,26 @@
+info:
+  name: " Publicar contenido"
+  type: http
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/dev/content/{{contentId}}"
+  body:
+    type: json
+    data: |2-
+        {
+          "active": true
+        }
+  auth: inherit
+
+runtime:
+  variables:
+    - name: contentId
+      value: 6b0a26c582c2707e26eb5ee1
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
