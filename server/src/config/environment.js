@@ -1,8 +1,6 @@
 import dotenv from 'dotenv';
 dotenv.config();
 
-
-
 // Validación defensiva fail-fast
 const requiredVars = ['PG_HOST', 'PG_DATABASE', 'PG_USER', 'MONGO_URI'];
 const missingVars = requiredVars.filter(v => !process.env[v]);
