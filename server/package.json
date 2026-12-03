@@ -21,7 +21,7 @@
     "mongodb",
     "polyglot"
   ],
-  "author": "Aprendiz ADSO - CADPH Garzón",
+  "author": "Jorge-Devia",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^3.0.2",
